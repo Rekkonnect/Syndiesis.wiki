@@ -13,7 +13,7 @@ The top bar has the following buttons:
 
 There is an active blinking cursor that indicates the current position of the cursor. When the cursor moves, a portion of the text is highlighted, which is the deepest syntax tree view node on the position of the cursor. Hovering over other syntax tree view nodes will also change the highlight.
 
-Text can be edited using a plethora of navigation and manipulation operations, as shown in the keybinds too. Below are quickly listed:
+Text can be edited using a plethora of navigation and manipulation operations, as shown in the [[keybinds|Keybinds-and-user-input]] too. Below are quickly listed:
 - Select
 - Delete
 - Cut/copy/paste
