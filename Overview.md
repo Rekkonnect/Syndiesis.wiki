@@ -1,6 +1,6 @@
 # Program overview
 
-The program contains a code editor and a syntax tree viewer, on the left and right sides of the window respectively. The code editor displays and enables editing the current code, and the analysis viewer displays the syntactic or semantic analysis of the code in the code editor. The code is only modified from the code editor, or by pasting using the Paste over button.
+The program contains a code editor and an analysis viewer, on the left and right sides of the window respectively. The code editor displays and enables editing the current code, and the analysis viewer displays the syntactic or semantic analysis of the code in the code editor. The code is only modified from the code editor, or by pasting using the Paste over button.
 
 The top bar has the following buttons:
 - **Reset**: Resets the current code to the initial code snippet that Syndiesis displays upon loading.
