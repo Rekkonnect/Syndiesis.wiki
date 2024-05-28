@@ -9,6 +9,9 @@ Numerous keybinds and pointer actions are implemented and supported in the progr
   - `Click + drag` - Select range of text
 - Syntax list view
   - `Left click` - Toggle node expansion state
+  - `Ctrl + left click` - Copy entire text line of node
+  - `Ctrl + Shift + left click` - Copy full text of hovered part of text
+  - `Alt + left click` - Expand current node recursively by N levels, as specified in the settings
   - `Ctrl + right click` - Move cursor to hovered node
   - `Ctrl + Shift + right click` - Select hovered node's code snippet span (without trivia) and move cursor to start
 
