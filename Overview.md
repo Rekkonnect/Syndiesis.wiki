@@ -11,7 +11,7 @@ The top bar has the following buttons:
 
 ## Code editor
 
-There is an active blinking caret that indicates the current position of the caret. When the caret moves, a portion of the text is highlighted, which is the deepest syntax tree view node on the position of the cursor. Hovering over other syntax tree view nodes will also change the highlight.
+There is an active blinking caret that indicates the current position of the caret. When the caret moves, a portion of the text is highlighted, which is the deepest analysis tree view node on the position of the cursor. Hovering over other analysis tree view nodes will also change the highlight.
 
 Text can be edited using a plethora of navigation and manipulation operations, as shown in the [[keybinds|Keybinds-and-user-input]] too. Below are quickly listed:
 - Select
