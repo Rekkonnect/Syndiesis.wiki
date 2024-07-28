@@ -7,7 +7,7 @@ Numerous keybinds and pointer actions are implemented and supported in the progr
   - `Shift + left click` - Move cursor to place with selection
   - `Double left click` - Trigger word selection
   - `Click + drag` - Select range of text
-- Syntax list view
+- Analysis view
   - `Left click` - Toggle node expansion state
   - `Ctrl + left click` - Copy entire text line of node
   - `Ctrl + Shift + left click` - Copy full text of hovered part of text
@@ -28,6 +28,8 @@ Numerous keybinds and pointer actions are implemented and supported in the progr
     - `Ctrl+Home` / `Ctrl+End` - Move to start or end of document
     - `PageUp` / `PageDown` - Move to next or previous page of visible lines
     - `Ctrl+PageUp` / `Ctrl+PageDown` - Move to first or last visible line in the current position
+    - `F12` - Go to definition
+    - `Ctrl+Tab` - Focus on the code editor
   - Manipulation
     - `Back` - Delete one character left
     - `Delete` - Delete one character right
@@ -42,3 +44,5 @@ Numerous keybinds and pointer actions are implemented and supported in the progr
     - `Ctrl+A` - Select all
     - `Tab` - Insert up to N spaces to fill a N-character section within the line, or increase indentation on selected lines
     - `Shift+Tab` - Reduce indentation on current or selected lines
+    - `Ctrl+Z` - Undo
+    - `Ctrl+Y` - Redo
