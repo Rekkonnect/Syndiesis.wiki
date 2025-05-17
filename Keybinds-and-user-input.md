@@ -46,3 +46,4 @@ Numerous keybinds and pointer actions are implemented and supported in the progr
     - `Shift+Tab` - Reduce indentation on current or selected lines
     - `Ctrl+Z` - Undo
     - `Ctrl+Y` - Redo
+    - `Ctrl+Shift+Z` - Redo
