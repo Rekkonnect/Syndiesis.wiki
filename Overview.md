@@ -30,7 +30,11 @@ The currently hovered syntax item is highlighted in the editor. A more faded col
 
 The editor supports changing between the two languages (C# and VB). The language can be automatically detected basde on the current text (opt-in by default). It is also possible to manually change the language, along with the version of the language that is being used.
 
-For the automatic language detection, when the text changes, the text is parsed as both a C# and a VB source. The detected language is the one whose parsed tree has the fewer missing tokens.
+For the automatic language detection, when the text changes, the text is parsed as both a C# and a VB source. The detected language is the one whose parsed tree has the fewer skipped and missing tokens, with a very simple penalty scoring system:
+```
+Penalty = Skipped * 1.2 + Missing * 1.1
+```
+In the case of a tie, C# is chosen.
 
 Every time that the language or its version is changed, the compilation is spun anew. This is because setting syntax trees with a different language version does not affect the inferred language version of the compilation, a limitation by Roslyn. Thankfully this does not impose any large performance issues.
 
@@ -38,13 +42,11 @@ The compilation also includes all the dependencies Syndiesis uses, so most publi
 
 ### Limitations
 
-- Code editor
-  - Text zooming is not implemented
 - Compilation
   - Managing NuGet packages is not supported
   - Only one source is editable at a time
   - Only one language is usable at a time
-  - Loading and referring to extra source files
+  - Loading and referring to extra source files is not supported
 
 ## Analysis view
 
@@ -108,6 +110,7 @@ Each node in the analysis view has a discriminator which denotes the kind of the
 |---------------|---------|
 | `S` | `ISymbol` |
 | `SC` | `IReadOnlyList<ISymbol>` |
+| `P` | `SymbolDisplayPart` or a collection of it |
 | `A` | `AttributeData` |
 | `AL` | `IReadOnlyList<AttributeData>` |
 | `TC` | `TypedConstant` |
